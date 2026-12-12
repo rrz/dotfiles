@@ -1,3 +1,6 @@
+config-version = 2
+persistent-workspaces = ["1", "2", "3", "4", "5", "A", "C", "G", "M", "P", "R", "T", "V", "W", "Z"]
+
 # You can use it to add commands that run after login to macOS user session.
 # 'start-at-login' needs to be 'true' for 'after-login-command' to work
 # Available commands: https://nikitabobko.github.io/AeroSpace/commands
@@ -127,6 +130,7 @@ alt-p = 'workspace P'
 alt-w = 'workspace W'
 alt-r = 'workspace R'
 alt-t = 'workspace T'
+alt-v = 'workspace V'
 alt-z = 'workspace Z'
 
 # See: https://nikitabobko.github.io/AeroSpace/commands#move-node-to-workspace
@@ -143,6 +147,7 @@ alt-shift-p = 'move-node-to-workspace P'
 alt-shift-w = 'move-node-to-workspace W'
 alt-shift-r = 'move-node-to-workspace R'
 alt-shift-t = 'move-node-to-workspace T'
+alt-shift-v = 'move-node-to-workspace V'
 alt-shift-z = 'move-node-to-workspace Z'
 
 # See: https://nikitabobko.github.io/AeroSpace/commands#workspace-back-and-forth
@@ -221,3 +226,8 @@ run = ['layout tiling', 'move-node-to-workspace 3']
 if.app-id = 'com.bitwarden.desktop'
 check-further-callbacks = true
 run = ['layout tiling', 'move-node-to-workspace 3']
+
+[[on-window-detected]]
+if.app-id = 'com.microsoft.VSCode'
+check-further-callbacks = true
+run = ['layout tiling', 'move-node-to-workspace V']
